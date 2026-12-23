@@ -13,4 +13,3 @@
 - Association of International Students
 - Girls Who Code
 - Vietnamese Students Association
-- Rewriting the Code Member
